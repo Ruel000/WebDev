@@ -1,0 +1,183 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ecf0f1;
+    color: #333;
+    line-height: 1.6;
+    padding: 40px 0;
+    font-size: 1.1em;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transform: translateY(0);
+    transition: transform 0.3s ease-out;
+}
+
+.container:hover {
+    transform: translateY(-5px); /* Slight lift effect on hover */
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+    border-bottom: 3px solid #2980b9;
+    padding-bottom: 15px;
+}
+
+header h1 {
+    font-size: 3.5em;
+    color: #34495e;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    position: relative;
+    animation: fadeIn 1s ease-out;
+}
+
+header h1::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 4px;
+    background-color: #2980b9;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+main {
+    font-size: 1.15em;
+    color: #555;
+    line-height: 1.75;
+}
+
+.chapter {
+    margin-bottom: 50px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e1e1e1;
+    transition: transform 0.2s ease-in-out;
+}
+
+.chapter:hover {
+    transform: translateX(5px); /* Subtle hover effect for chapters */
+}
+
+.chapter h2 {
+    font-size: 2.3em;
+    color: #2980b9;
+    font-weight: 600;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.chapter h2::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 5px;
+    background-color: #2980b9;
+    bottom: -3px;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.chapter p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: justify;
+    color: #666;
+    opacity: 0;
+    animation: fadeIn 1.5s forwards;
+}
+
+.chapter:hover h2 {
+    color: #1abc9c; /* Change title color on hover */
+}
+
+.chapter:hover h2::after {
+    width: 100px; /* Expand underline on hover */
+}
+
+/* Epilogue */
+.epilogue p {
+    font-size: 1.4em;
+    font-weight: 700;
+    color: #e74c3c;
+    text-transform: uppercase;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #f7f7f7;
+    border-left: 10px solid #e74c3c;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+}
+
+.epilogue:hover p {
+    background-color: #f0e4e4; /* Change background color when hovered */
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 1.1em;
+    color: #888;
+    margin-top: 60px;
+    border-top: 1px solid #e1e1e1;
+    background-color: #34495e;
+    color: white;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 2.8em;
+    }
+
+    .chapter h2 {
+        font-size: 2em;
+    }
+
+    .chapter p {
+        font-size: 1em;
+    }
+
+    .epilogue p {
+        font-size: 1.2em;
+    }
+}
