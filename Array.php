@@ -1,16 +1,19 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Array</title>
-</head>
+    <?php
+    include 'Header.php';
+    ?>
+<head>
 <body> 
-    <h1>Array</h1>
-
+    <h3>Array:</h3>
 <?php
-    $fruits =[1,2,3,4,5,6,7,8,9,10];
-    echo$fruits[8];
+// Indexed array
+$fruits = array("Apple", "Banana", "Cherry");
+
+// Print the whole array
+echo"Result: " .$fruits[2];
+
 ?>
+  <?php
+    include 'footer.php';
+  ?>
 </body>
 </html>
